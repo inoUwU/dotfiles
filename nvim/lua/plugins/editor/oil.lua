@@ -12,5 +12,8 @@ return {
       max_width = 0.7,
       max_height = 0.5,
     },
+    view_options = {
+      show_hidden = true,
+    },
   },
 }
