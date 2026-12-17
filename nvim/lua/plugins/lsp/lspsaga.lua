@@ -11,11 +11,11 @@ return {
     keymap.set("n", "<leader>lo", "<cmd>Lspsaga outline<cr>", { desc = "OutLine" })
     keymap.set("n", "<leader>lf", "<cmd>Lspsaga finder<cr>", { desc = "Finder" })
     keymap.set("n", "<leader>lp", "<cmd>Lspsaga peek_definition<cr>", { desc = "Peek definition" })
-    keymap.set("n", "<leader>lsb", "<cmd>Lspsaga show_buf_diagnostics<cr>", { desc = "Show buf diagnostics" })
+    keymap.set("n", "<leader>xb", "<cmd>Lspsaga show_buf_diagnostics<cr>", { desc = "Show buf diagnostics" })
     keymap.set("n", "<leader>li", "<cmd>Lspsaga hover_doc<cr>", { desc = "Hover doc" })
     keymap.set(
       "n",
-      "<leader>lsw",
+      "<leader>xw",
       "<cmd>Lspsaga show_workspace_diagnostics ++float<cr>",
       { desc = "Show workspace diagnostics" }
     )
