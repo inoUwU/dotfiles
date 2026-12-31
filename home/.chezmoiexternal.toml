@@ -71,6 +71,13 @@ url = {{ print "file://" $path | quote }}
     {{- $_ := set $files . (joinPath $nvim (trimPrefix "nvim/" .)) -}}
   {{- end -}}
 {{- end -}}
+{{- if eq .chezmoi.os "linux" -}}
+  {{- range (output "git" "-C" $root "ls-files" "-z" "--cached" "--others" "--exclude-standard" "--deduplicate" "--" "shojiwm/src/" "shojiwm/package.json" "shojiwm/tsconfig.json" "shojiwm/.editorconfig") | splitList "\x00" -}}
+    {{- if and . (stat (joinPath $root .)) -}}
+      {{- $_ := set $files . (joinPath $config .) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
 {{- range $source, $target := $files -}}
   {{- template "localFile" (dict "home" $home "root" $root "source" $source "target" $target "windows" $windows) -}}
 {{- end -}}

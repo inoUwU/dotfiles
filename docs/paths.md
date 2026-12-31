@@ -12,6 +12,7 @@
 | WezTerm | `~/.config/wezterm/` | `~\.config\wezterm\` |
 | Nushell | 配置なし | `%APPDATA%\nushell\autoload\` |
 | Ghostty | `~/.config/ghostty/` | 配置なし |
+| ShojiWM | Linux のみ `~/.config/shojiwm/` | 配置なし |
 | tmux | `~/.tmux.conf` | 配置なし |
 
 Windows メモ:
